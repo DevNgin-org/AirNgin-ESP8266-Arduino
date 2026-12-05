@@ -7,8 +7,10 @@
 ## نصب در Arduino IDE
 
 1. در Preferences، نشانی `https://arduino.esp8266.com/stable/package_esp8266com_index.json` را به فهرست Boards Manager URLs اضافه کنید. در Boards Manager بستهٔ **esp8266 by ESP8266 Community** نسخهٔ ۳.۱.۲ را نصب کنید.
-2. در Library Manager کتابخانهٔ **MQTT** نوشتهٔ **Joel Gaehwiler** نسخهٔ ۲.۶.۰ را نصب کنید. سپس از **Sketch → Include Library → Add .ZIP Library** بستهٔ [AirNginESP8266-0.1.2.zip از صفحهٔ انتشار](https://github.com/DevNgin-org/AirNgin-ESP8266-Arduino/releases/tag/v0.1.2) را انتخاب کنید.
-3. در **File → Examples → AirNginESP8266** مثال را باز کنید. برد **NodeMCU 1.0 (ESP-12E Module)** یا **LOLIN(WEMOS) D1 R2 & mini** را انتخاب کنید. سرعت Serial Monitor برابر ۱۱۵۲۰۰ است.
+   کتابخانه‌های Wi-Fi، mDNS، EEPROM و BearSSL همراه همین بسته نصب می‌شوند.
+2. در **Library Manager** عبارت **AirNginESP8266** را جست‌وجو کنید و **Install** را بزنید. اگر دربارهٔ وابستگی‌ها سؤال شد، **Install all** را انتخاب کنید تا کتابخانهٔ **MQTT** نوشتهٔ **Joel Gaehwiler** نسخهٔ ۲.۶.۰ یا بالاتر هم نصب شود. در Arduino CLI همین کار با فرمان `arduino-cli lib install AirNginESP8266` انجام می‌شود.
+3. اگر کتابخانه هنوز در فهرست شما دیده نمی‌شود، [فایل ZIP نسخهٔ منتشرشده](https://github.com/DevNgin-org/AirNgin-ESP8266-Arduino/releases/tag/v0.1.2) را از **Sketch → Include Library → Add .ZIP Library** اضافه کنید و **MQTT** نسخهٔ ۲.۶.۰ یا بالاتر را از Library Manager نصب کنید.
+4. در **File → Examples → AirNginESP8266** مثال را باز کنید. برد **NodeMCU 1.0 (ESP-12E Module)** یا **LOLIN(WEMOS) D1 R2 & mini** را انتخاب کنید. سرعت Serial Monitor برابر ۱۱۵۲۰۰ است.
 
 ## انتخاب روش راه‌اندازی
 

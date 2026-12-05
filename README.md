@@ -6,7 +6,10 @@ An Arduino library for ESP8266 Wi-Fi devices using the AirNgin 1.6 MQTT wire pro
 
 ## Quick start
 
-Install **esp8266 by ESP8266 Community 3.1.2** in Boards Manager and **MQTT by Joel Gaehwiler 2.6.0** in Library Manager. Download **AirNginESP8266-0.1.2.zip** from [Releases](https://github.com/DevNgin-org/AirNgin-ESP8266-Arduino/releases/tag/v0.1.2) and select it under **Sketch → Include Library → Add .ZIP Library**. Select **File → Examples → AirNginESP8266 → ManagedLED**. Set the registered serial, matching four-character producer code and the product's 8–63 character setup AP password. Select NodeMCU 1.0 (ESP-12E Module) or LOLIN(WEMOS) D1 R2 & mini. Upload and open Serial Monitor at 115200.
+1. Add `https://arduino.esp8266.com/stable/package_esp8266com_index.json` to **Additional Boards Manager URLs** in Preferences. Install **esp8266 by ESP8266 Community 3.1.2** in Boards Manager. This board package supplies Wi-Fi, mDNS, EEPROM and BearSSL.
+2. In **Library Manager**, search for **AirNginESP8266**, click **Install**, and choose **Install all** if prompted. Arduino installs **MQTT by Joel Gaehwiler** (2.6.0 or later) as a dependency. With Arduino CLI, run `arduino-cli lib install AirNginESP8266`.
+3. If your index does not show the library yet, download [the release ZIP](https://github.com/DevNgin-org/AirNgin-ESP8266-Arduino/releases/tag/v0.1.2), select **Sketch → Include Library → Add .ZIP Library**, and install **MQTT by Joel Gaehwiler** (2.6.0 or later) in Library Manager.
+4. Select **File → Examples → AirNginESP8266 → ManagedLED**. Set the registered serial, matching four-character producer code and the product's 8–63 character setup AP password. Select NodeMCU 1.0 (ESP-12E Module) or LOLIN(WEMOS) D1 R2 & mini. Upload and open Serial Monitor at 115200.
 
 Add the device to your project from the AirNgin mobile app. With a fresh managed profile, connect to the device's temporary `<serial>_Device` network during the first 120 seconds. Once the serial monitor reports `MQTT ready`, send `ch1=on` and `ch1=off` from the app and check both the built-in active-low LED and the channel report. Configure the corresponding operations in your AirNgin product. Fill in the empty identity fields locally. The producer is four ASCII letters or digits; the remaining ten serial characters are digits or uppercase ASCII letters.
 
