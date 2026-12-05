@@ -7,12 +7,12 @@ wire="$root/src/wire"
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 cd "$tmp"
-cc -std=c11 -O2 -I"$wire" -I"$bear/inc" -I"$bear/src" -c "$wire"/*.c \
+cc -D_POSIX_C_SOURCE=200809L -std=c11 -O2 -I"$wire" -I"$bear/inc" -I"$bear/src" -c "$wire"/*.c \
     "$bear/src/symcipher/aes_ct.c" "$bear/src/symcipher/aes_ct_ctr.c" "$bear/src/symcipher/aes_ct_enc.c" \
     "$bear/src/aead/gcm.c" "$bear/src/hash/ghash_ctmul32.c" "$bear/src/codec/"*.c
 ar rcs wire.a ./*.o
 for name in crypto identity provision_query topic time; do
-    cc -std=c11 -O2 -I"$wire" "$root/tests/test_$name.c" wire.a -lm -o test
+    cc -D_POSIX_C_SOURCE=200809L -std=c11 -O2 -I"$wire" "$root/tests/test_$name.c" wire.a -lm -o test
     ./test
 done
 c++ -std=c++14 -I"$root/src" "$root/tests/test_mobile.cpp" "$root/src/AirNginWire.cpp" wire.a -o test
