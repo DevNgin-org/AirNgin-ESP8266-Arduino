@@ -1,0 +1,11 @@
+{
+  "name": "AirNginESP8266",
+  "version": "0.1.1",
+  "description": "AirNgin Wi-Fi provisioning, command replies and MQTT telemetry for ESP8266 Arduino.",
+  "homepage": "https://github.com/DevNgin-org/AirNgin-ESP8266-Arduino",
+  "authors": [{"name": "AirNgin Team", "email": "dev@airngin.com"}],
+  "frameworks": ["arduino"],
+  "platforms": ["espressif8266"],
+  "headers": ["AirNginESP8266.h"],
+  "dependencies": {"256dpi/MQTT": "^2.6.0"}
+}
