@@ -1,5 +1,9 @@
 # AirNginESP8266
 
+**AirNgin libraries · کتابخانه‌های ایر انجین**
+
+[ESP32 CoAP](https://github.com/DevNgin-org/AirNgin-CoAP) · [STM32 CoAP LAN](https://github.com/DevNgin-org/AirNgin-CoAP-STM32-LAN) · [ESP32 MQTT](https://github.com/DevNgin-org/AirNgin-Arduino) · [STM32 MQTT LAN](https://github.com/DevNgin-org/AirNginSTM32LAN) · [ESP-IDF MQTT](https://github.com/DevNgin-org/airngin-esp-idf-sdk) · [Simulator](https://github.com/DevNgin-org/AirNgin-Hardware-Simulator)
+
 An Arduino library for ESP8266 Wi-Fi devices using the AirNgin 1.6 MQTT wire protocol. [راهنمای نصب و تست فارسی](README.fa.md)
 
 [Line-by-line guide to all five examples](docs/examples.en.md) · [USB setup and troubleshooting](#usb-setup-and-testing)
