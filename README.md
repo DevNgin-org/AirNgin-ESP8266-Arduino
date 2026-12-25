@@ -60,3 +60,7 @@ Open this source directory in PlatformIO. Run `pio run -e nodemcuv2 -e d1_mini`.
 The protocol fixtures cover the AES known-answer vector and rejection cases, topic names, serial checks, setup query decoding, managed/direct profile fields, time parsing and addressed commands. Compilation covers NodeMCU 1.0 and D1 mini. A ManagedLED test build on a physical ESP8266EX with 4 MB flash joined Wi-Fi, connected to the TLS broker, restored its saved USB profile after reset, received both ch1 commands and received a QoS 1 acknowledgement for each applied state. Other examples and the D1 mini target have compile and protocol coverage; mobile SoftAP provisioning, mDNS and layer 2 were not independently verified on this hardware.
 
 The wire implementation is adapted from AirNgin's ESP and STM32 libraries. License notices for that code and cJSON are included. [AirNgin ESP32 SDK](https://github.com/DevNgin-org/AirNgin-Arduino) · [ESP8266 BearSSL documentation](https://arduino-esp8266.readthedocs.io/en/3.1.2/esp8266wifi/bearssl-client-secure-class.html) · [MQTT dependency](https://github.com/256dpi/arduino-mqtt)
+
+## [Try it yourself](examples/DualSwitch)
+
+Register ch1 and ch2 with on/off values. Turn both on, then turn ch1 off. ch2 stays on. State lives in RAM and resets on reboot.
